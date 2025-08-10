@@ -1,0 +1,66 @@
+/* Center everything */
+.app-container {
+  max-width: 400px;
+  margin: 50px auto;
+  font-family: 'Patrick Hand', cursive; /* Handwriting font */
+}
+
+/* Todo list */
+.todo-list {
+  margin-bottom: 20px;
+}
+
+.todo-item {
+  background: #fff8dc;
+  padding: 10px;
+  margin: 5px 0;
+  border-left: 4px solid #f4a261;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius:10px;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Notepad-style form */
+.notepad-form textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background: repeating-linear-gradient(
+    #fff8dc,
+    #fff8dc 28px,
+    #e5d4a1 29px
+  );
+  line-height: 30px;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+  border-radius:10px;
+}
+
+.btn1{
+  border-radius:10px;
+}
+
+.notepad-form button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #f4a261;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.notepad-form button:hover {
+  background: #e76f51;
+}
